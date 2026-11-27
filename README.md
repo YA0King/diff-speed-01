@@ -1,6 +1,10 @@
 # diff-speed-01 — a faster drop-in for makefun-diff 1.0.0
 
-[![make.fun](https://make.fun/badge/bounty/diff-speed-01-run-20261126)](https://make.fun/bounty/diff-speed-01-run-20261126)
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/YA0King/diff-speed-01/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/YA0King/diff-speed-01/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
+Built for [make.fun's "Diff two texts faster, 27 November 2026" bounty](https://make.fun/bounty/diff-speed-01-run-20261126).
 
 `run(input)` returns exactly what makefun-diff 1.0.0's `diffPatch` returns for
 the same `{ old, new }`, as one JSON string: the common prefix of lines is
